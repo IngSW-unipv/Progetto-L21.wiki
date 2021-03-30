@@ -15,7 +15,8 @@ _Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
 5. La calcolatrice plotta il grafico della funzione derivata.
 
 **Estensioni**:
-a) Se la calcolatrice lancia un'eccezione:
+
+Se la calcolatrice lancia un'eccezione:
 1. L'interfaccia utente chiede di inserire una nuova funzione (specificando la causa dell'errore: sintassi, definizione errata...)
 2. Seguire lo scenario principale di successo.
 
