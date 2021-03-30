@@ -8,8 +8,8 @@ _Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
 
 1. L'utente disegnatore inserisce una funzione in forma analitica.
 2. La calcolatrice grafica determina delle coordinate e calcola gli zeri e gli estremanti.
-3. La calcolatrice plotta le coordinate, ed evidenzia gli zeri e gli estremanti.
-4. L'utente disegnatore può richiedere alla calcolatrice di stimare la derivata.
+3. La calcolatrice grafica plotta le coordinate, ed evidenzia gli zeri e gli estremanti.
+4. L'utente disegnatore può richiedere alla calcolatrice grafica di stimare la derivata.
 5. La calcolatrice plotta grafico approssimato della derivata.
 
 
