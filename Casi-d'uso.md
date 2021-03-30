@@ -27,10 +27,10 @@ a) Se la calcolatrice lancia un'eccezione:
 # Use Case UC2: Plottare set di punti 
 _(forma breve)_
 
-Un utente inserisce un insieme di punti. La calcolatrice grafica plotta i punti e crea una interpolazione degli stessi. Inoltre l'utente può specificare se preferisce un'interpolazione per spezzate oppure un'unica retta (line of best fit).
+L'utente disegnatore inserisce un insieme di punti. La calcolatrice grafica plotta i punti e crea una interpolazione degli stessi. Inoltre l'utente può specificare se preferisce un'interpolazione per spezzate oppure un'unica retta (line of best fit).
 
 
 # Use Case UC3: Disegnare più funzioni
 _(forma breve)_
 
-L'utente inserisce un numero di funzioni maggiore di uno. La calcolatrice disegna il grafico di ogni funzione e ne evidenzia i punti di intersezione. 
+L'utente disegnatore inserisce un numero di funzioni maggiore di uno. La calcolatrice disegna il grafico di ogni funzione e ne evidenzia i punti di intersezione. 
