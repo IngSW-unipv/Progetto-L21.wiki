@@ -8,6 +8,7 @@
 	- calcolo degli estremanti
 	- stimare funzione derivata in forma analitica
 	- scala del grafico regolabile (zoom)
+        - supporto per la notazione matematica
 	- supporto  per  funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
 	- supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione, divisione e composizioni
 
@@ -17,12 +18,7 @@
 	- compatibilità con Java 8
 	- qualsiasi utente deve essere in grado si usare il sistema con una decina di minuti di spiegazione
 	- il processo di sviluppo e la consegna dei documenti devono avvenire sulla piattaforma GitHub
-	- "parser/interprete" per l'acquisizione delle funzioni in forma analitica
 
 ### Requisiti di dominio:
 	- calcolo del dominio della funzione (evitare i NaN)
 	- regolazione limiti del piano cartesiano
-        
-
-
-
