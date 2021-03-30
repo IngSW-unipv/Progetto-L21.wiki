@@ -1,7 +1,9 @@
 # Use Case UC1: Disegno funzione
-### **Livello**: Obiettivo Utente
-### **Attore Primario**: Utente disegnatore
-### **Stakeholders e interessi**:
+### Livello: 
+Obiettivo Utente
+### Attore Primario: 
+Utente disegnatore
+### Stakeholders e interessi:
 _Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
 ### Scenario principale di successo:
 1. Un utente inserisce una funzione in forma analitica.
