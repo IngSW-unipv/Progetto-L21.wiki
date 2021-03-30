@@ -20,9 +20,11 @@ a) Se il sistema fallisce:
 
 # Use Case UC2: Plottare set di punti 
 _(forma breve)_
+
 Un utente inserisce un insieme di punti. Il sistema plotta i punti e crea una interpolazione degli stessi. Inoltre l'utente può specificare se preferisce un'interpolazione per spezzate oppure un'unica retta.
 
 
 # Use Case UC3: Disegnare più funzioni
 _(forma breve)_
+
 Un utente può inserire un numero di funzioni maggiore di uno. Il sistema disegna il grafico di ogni funzione e ne evidenzia i punti di intersezione. 
