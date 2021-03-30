@@ -6,7 +6,7 @@ _Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
 ### Scenario principale di successo:
 
 
-1. L'utente disegnatore inserisce una funzione in forma analitica.
+1. L'utente disegnatore inserisce una funzione in forma chiusa .
 2. La calcolatrice grafica determina delle coordinate e calcola gli zeri e gli estremanti.
 3. La calcolatrice grafica plotta le coordinate, ed evidenzia gli zeri e gli estremanti.
 4. L'utente disegnatore può richiedere alla calcolatrice grafica di stimare la derivata.
@@ -20,7 +20,7 @@ a) Se la calcolatrice lancia un'eccezione:
 
 
 ### Requisiti speciali:
-- interprete per l'acquisizione delle funzioni in forma analitica.
+- interprete per l'acquisizione delle funzioni in forma chiusa.
 - scala del grafico regolabile (zoom).
 - livello di approsimazione a scelta dell'utente.
 
