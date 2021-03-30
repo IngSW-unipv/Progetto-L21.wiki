@@ -11,3 +11,14 @@
 	- supporto  per  funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
 	- supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione e divisione  
 
+### Requisiti non funzionali:
+	- livello di approsimazione a scelta dell'utente
+	- linguaggio di programmazione Java
+	- compatibilità con Java 8
+	- qualsiasi utente deve essere in grado si usare il sistema con una decina di minuti di spiegazione
+	- il processo di sviluppo e la consegna dei documenti devono avvenire sulla piattaforma GitHub
+	- "parser" per l'acquisizione delle funzioni in forma analitica
+
+### Requisiti di dominio:
+	- calcolo del dominio (evitare i NaN)
+	- 
