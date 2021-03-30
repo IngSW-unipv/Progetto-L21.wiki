@@ -1,10 +1,12 @@
 # Use Case UC1: Disegno funzione
-### Livello: Obiettivo Utente
-### Attore Primario: Utente disegnatore
-### Stakeholders e interessi:
-_Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
-### Scenario principale di successo:
+**Livello**: Obiettivo Utente
 
+**Attore Primario**: Utente disegnatore
+
+**Stakeholders e interessi**:
+_Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
+
+**Scenario principale di successo**:
 
 1. L'utente disegnatore inserisce una funzione in forma chiusa .
 2. La calcolatrice grafica determina delle coordinate e calcola gli zeri e gli estremanti.
@@ -12,14 +14,13 @@ _Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
 4. L'utente disegnatore può richiedere alla calcolatrice grafica di calcolare la derivata.
 5. La calcolatrice plotta il grafico della funzione derivata.
 
-
-### Estensioni:
+**Estensioni**:
 a) Se la calcolatrice lancia un'eccezione:
 1. L'interfaccia utente chiede di inserire una nuova funzione (specificando la causa dell'errore: sintassi, definizione errata...)
 2. Seguire lo scenario principale di successo.
 
 
-### Requisiti speciali:
+**Requisiti speciali**:
 - supporto per la notazione matematica
 - scala del grafico regolabile (zoom)
 - livello di approsimazione a scelta dell'utente.
