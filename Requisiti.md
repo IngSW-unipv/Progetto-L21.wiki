@@ -7,9 +7,11 @@
 	- calcolo della funzione derivata
 	- calcolo degli estremanti
 	- stimare funzione derivata in forma analitica
+        - cronologia delle funzioni disegnate
+        - visualizzazione delle coordinate sulla curva
 	- scala del grafico regolabile (zoom)
         - supporto per la notazione matematica
-	- supporto  per  funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
+	- supporto per funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
 	- supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione, divisione e composizioni
 
 ### Requisiti non funzionali:
