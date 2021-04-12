@@ -1,26 +1,30 @@
 # Requisiti
 
 ### Requisiti Funzionali:
-	- calcolo valore puntuale
-	- disegno curve di funzioni ad una variabile
-	- calcolo degli zeri 
-	- calcolo della funzione derivata
-	- calcolo degli estremanti
-	- stimare funzione derivata in forma analitica
-        - cronologia delle funzioni disegnate
-        - visualizzazione delle coordinate sulla curva
-	- scala del grafico regolabile (zoom)
-        - supporto per la notazione matematica
-	- supporto per funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
-	- supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione, divisione e composizioni
+
+Il sistema deve consetire:
+* calcolo valore puntuale
+* disegno curve di funzioni ad una variabile
+* calcolo degli zeri 
+* calcolo della funzione derivata
+* calcolo degli estremanti
+* stimare funzione derivata in forma analitica
+* cronologia delle funzioni disegnate
+* visualizzazione delle coordinate sulla curva
+* scala del grafico regolabile (zoom)
+* supporto per la notazione matematica
+* supporto per funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
+* supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione, divisione e composizioni
 
 ### Requisiti non funzionali:
-	- livello di approsimazione a scelta dell'utente
-	- linguaggio di programmazione Java
-	- compatibilità con Java 8
-	- qualsiasi utente deve essere in grado si usare il sistema con una decina di minuti di spiegazione
-	- il processo di sviluppo e la consegna dei documenti devono avvenire sulla piattaforma GitHub
+> Requisiti del prodotto
+* livello di approsimazione a scelta dell'utente
+* qualsiasi utente deve essere in grado si usare il sistema con una decina di minuti di spiegazione
+> Requisiti organizzativi
+* linguaggio di programmazione Java
+* compatibilità con Java 8
+* il processo di sviluppo e la consegna dei documenti devono avvenire sulla piattaforma GitHub
 
 ### Requisiti di dominio:
-	- calcolo del dominio della funzione (evitare i NaN)
-	- regolazione limiti del piano cartesiano
+* calcolo del dominio della funzione (evitare i NaN)
+* regolazione limiti del piano cartesiano
