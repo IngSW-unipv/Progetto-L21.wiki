@@ -1,4 +1,6 @@
 # Use Case UC1: Disegno funzione
+**Portata**: Calcolatrice grafica per funzioni ad una variabile
+
 **Livello**: Obiettivo Utente
 
 **Attore Primario**: Utente disegnatore
