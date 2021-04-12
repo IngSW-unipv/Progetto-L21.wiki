@@ -7,7 +7,7 @@
 
 **Stakeholders e interessi**:
 
-_Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
+* _Utente disegnatore_ : vuole osservare facilmente il grafico della funzione
 
 **Scenario principale di successo**:
 
