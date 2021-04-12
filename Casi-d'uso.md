@@ -28,6 +28,7 @@ a] In qualsiasi moemento la calcolatrice lancia un'eccezione :
 
 **Requisiti speciali**:
 - supporto per la notazione matematica
+- internalizzazione della lingua sul testo visualizzato
 - scala del grafico regolabile (zoom)
 - livello di approsimazione a scelta dell'utente.
 
