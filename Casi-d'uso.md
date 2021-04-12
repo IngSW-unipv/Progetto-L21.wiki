@@ -14,14 +14,17 @@
 1. L'utente disegnatore inserisce una funzione in forma chiusa .
 2. La calcolatrice grafica determina delle coordinate, calcola gli zeri e gli estremanti.
 3. La calcolatrice grafica plotta le coordinate, ed evidenzia gli zeri e gli estremanti.
-4. L'utente disegnatore può richiedere alla calcolatrice grafica di calcolare la derivata.
+4. L'utente disegnatore richiede alla calcolatrice grafica di calcolare la derivata.
 5. La calcolatrice plotta il grafico della funzione derivata.
 
 **Estensioni**:
 
-Se la calcolatrice lancia un'eccezione:
-1. L'interfaccia utente chiede di inserire una nuova funzione (specificando la causa dell'errore: sintassi, definizione errata...)
-2. Seguire lo scenario principale di successo.
+a] In qualsiasi moemento la calcolatrice lancia un'eccezione :
+1. L'interfaccia utente chiede di inserire una nuova funzione, annulando la precedente (specificando la causa dell'errore: sintassi, definizione errata...)
+1. Seguire lo scenario principale di successo.
+
+4.a] L'utente ha la possiilità di richiedere derivate di ogni ordine, purchè esista.
+
 
 **Requisiti speciali**:
 - supporto per la notazione matematica
