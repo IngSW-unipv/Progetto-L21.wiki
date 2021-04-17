@@ -1,0 +1,1 @@
+![](https://github.com/IngSW-unipv/Progetto-L21/blob/main/images/ModelloDominio.JPG)
