@@ -64,6 +64,10 @@ FunctionIF è l'equivalente di "ComponentIF" in uno schema che s'ispira al patte
 
 Infatti, FunctionIF può essere implementata da un oggetto "foglia" (Constant, Variable), come da un oggetto "composto" (UnaryFunction, BinaryFunction, composizione di FunctionIF, prodotto fra FunctionIF, derivata di prodotto di FunctionIF ecc...). 
 
+
+![Model Hierarchy](https://github.com/IngSW-unipv/Progetto-L21/blob/main/images/model_hierarchy.png)
+
+
 Le operazioni di derivazione e semplificazione, vengono eseguite ricorsivamente e polimorficamente. Il "base-case" corrisponde al valore di ritorno di una "foglia", cioè di una Constant o una Variable.
 
 
