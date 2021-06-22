@@ -38,6 +38,8 @@ Calculator fa anche da **facade controller**, in quanto viene chiamato direttame
 
 Calculator notifica i suoi **CalculatorListeners**, quando accade un "cambiamento rilevante".
 
+![Controller UML](https://github.com/IngSW-unipv/Progetto-L21/blob/main/images/controller_uml.png)
+
 
 Un esempio di "cambiamento rilevante" può essere l'invocazione del metodo addFunction() di Calculator, da parte di un elemento dell'interfaccia utente.
 
