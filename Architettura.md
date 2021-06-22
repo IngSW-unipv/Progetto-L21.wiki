@@ -62,7 +62,7 @@ FunctionIF è l'archetipo di tutto ciò che si vorrebbe poter fare con una funzi
 
 FunctionIF è l'equivalente di "ComponentIF" in uno schema che s'ispira al pattern Composite.
 
-Infatti, FunctionIF può essere implementata da un oggetto "foglia" (Constant, Variable, UnaryFunction...), come da un oggetto "composto" (composizione di FunctionIF, prodotto fra FunctionIF, derivata di prodotto di FunctionIF ecc...). 
+Infatti, FunctionIF può essere implementata da un oggetto "foglia" (Constant, Variable), come da un oggetto "composto" (UnaryFunction, BinaryFunction, composizione di FunctionIF, prodotto fra FunctionIF, derivata di prodotto di FunctionIF ecc...). 
 
 Le operazioni di derivazione e semplificazione, vengono eseguite ricorsivamente e polimorficamente. Il "base-case" corrisponde al valore di ritorno di una "foglia", cioè di una Constant o una Variable.
 
