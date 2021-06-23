@@ -7,4 +7,5 @@ Elenco dei documenti
 * [[Architettura]]: descrizione dell'architettura del progetto
 * [[Progetto]]: documentazione di progetto (design)
 * [[Verifica e convalida]]: descrizione dei test 
+* [[Istruzioni per l'esecuzione]]: una serie di istruzioni per l'esecuzione consapevole del programma 
 
