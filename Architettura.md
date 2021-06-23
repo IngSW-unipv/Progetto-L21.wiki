@@ -154,6 +154,14 @@ A oggi CalculatorListener è implementato da:
 * InsertedFunctionsPanel
 * TextualScanning (la nostra shell UI sperimentale)
 
+## GraphPanel: disegno di una funzione
+
+Il disegno vero e proprio di una funzione avviene nella classe GraphPanel. Appena GraphPanel viene notificato dell'aggiunta di una FunctionIF e la riceve, la aggiunge alla sua lista interna di FunctionIF da plottare. 
+
+Ogni FunctionIF da plottare viene campionata (avvalendosi del metodo d'interfaccia getSamples()). Dopo il campionamento si ottiene una lista di Coordinate, che sono valori (a virgola mobile) su un grafico Cartesiano. 
+
+Dette Coordinate, per essere plottate su un pannello, devono essere convertite da GraphPanel in Point, applicando una trasformazione lineare che mappa il punto Cartesiano in un pixel sul pannello. 
+
 
 # PERSISTENZA:
 
