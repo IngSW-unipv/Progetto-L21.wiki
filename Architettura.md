@@ -119,7 +119,7 @@ Un'altra componente fondamentale del progetto è quella che si occupa di convert
 ## Parser:
 
 
-Il parser si appoggia ad una libreria esterna per ottenere una lista postfissa dall'espressione in forma infissa inserita dall'utente. 
+Il parser si appoggia ad una [libreria](https://github.com/scijava/parsington)esterna per ottenere una lista postfissa dall'espressione in forma infissa inserita dall'utente. 
 
 La lista postfissa ottenuta dal metodo di libreria viene formattata per adattarla al Builder.
 
