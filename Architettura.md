@@ -1,26 +1,27 @@
 # TL;DR:
 
-__I principali sottosistemi o macro-aree del progetto sono:__
+I principali sottosistemi o macro-aree del progetto sono:
 
-**Controllo**: mediate un facade controller che viene chiamato dai metodi di input, e che notifica i suoi osservatori._
+**Controllo**: mediante un facade controller che viene chiamato dai metodi di input, e che notifica i suoi osservatori.
 
-_Facade controllers esposti: Calculator_
-_Interfacce esposte: CalculatorLister_
+* Facade controllers esposti: Calculator
+* Interfacce esposte: CalculatorListener
 
-**Modello**: Segue il pattern  Composite. "Tutto è una FunctionIF"._
+**Modello**: Segue il pattern  Composite. 
+* "Tutto è una FunctionIF".
 
-_Interfacce esposte: FunctionIF_
+* Interfacce esposte: FunctionIF
 
-**Parser**: converte un'espressione infissa in una lista postfissa, assembla un oggetto FunctionIF._
+**Parser**: converte un'espressione infissa in una lista postfissa, assembla un oggetto FunctionIF.
 
-_Metodi esposti: Parser.parseAndBuild(), chiamato soltanto dal controller._
+* Metodi esposti: Parser.parseAndBuild(), (chiamato soltanto dal controller).
 
-**View**: Le sue componenti principali implementano l'interfaccia CalculatorListener. Le sue componenti di input chiamano il facade controller Calculator per passargli l'input dell'utente._
+**View**: Le sue componenti principali implementano l'interfaccia CalculatorListener. Le sue componenti di input chiamano il facade controller Calculator per passargli l'input dell'utente.
 
-**Persistenza**: utilizza dei "file di configurazione dinamici e osservabili"._
+**Persistenza**: utilizza dei "file di configurazione dinamici e osservabili".
 
-_Oeggetti esposti: Module_
-_Singleton esposti: ModuleManager_
+* Oggetti esposti: Module
+* Singleton esposti: ModuleManager
 
 ## **_(fine TL;DR)_**
 
@@ -113,7 +114,7 @@ Ciascuna implementazione può basarsi su un singolo algoritmo di calcolo degli z
 
 Un'altra componente fondamentale del progetto è quella che si occupa di convertire dell'input valido dell'utente, immesso in forma di stringa, in un oggetto utilizzabile FunctionIF del modello.
 
-
+![parser and controller](https://github.com/IngSW-unipv/Progetto-L21/blob/main/images/controller_and_parser.png)
 
 ## Parser:
 
