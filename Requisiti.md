@@ -12,9 +12,7 @@ Il sistema deve consetire:
 * cronologia delle funzioni disegnate
 * visualizzazione delle coordinate sulla curva
 * scala del grafico regolabile (zoom)
-* supporto per la notazione matematica
-* supporto per funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
-* supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione, divisione e composizioni
+
 
 ### Requisiti non funzionali:
 > Requisiti del prodotto
@@ -26,5 +24,7 @@ Il sistema deve consetire:
 * il processo di sviluppo e la consegna dei documenti devono avvenire sulla piattaforma GitHub
 
 ### Requisiti di dominio:
-* calcolo del dominio della funzione (evitare i NaN)
-* regolazione limiti del piano cartesiano
+* rispetto del dominio della funzione (evitare i NaN)
+* supporto per la notazione matematica
+* supporto per funzioni  di  tipo  polinomiale,  trigonometrico,  esponenziale  e  logaritmico  
+* supporto per combinazioni di funzioni: somma, sottrazione, moltiplicazione, divisione e composizioni
