@@ -8,6 +8,7 @@ Il sistema deve consetire:
 * calcolo degli zeri 
 * calcolo della funzione derivata
 * calcolo degli estremanti
+* numero di funzioni massime inseribili
 * mostrare funzione derivata in forma analitica
 * cronologia delle funzioni disegnate
 * visualizzazione delle coordinate sulla curva
