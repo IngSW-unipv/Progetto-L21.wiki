@@ -8,7 +8,7 @@ Il sistema deve consetire:
 * calcolo degli zeri 
 * calcolo della funzione derivata
 * calcolo degli estremanti
-* stimare funzione derivata in forma analitica
+* mostrare funzione derivata in forma analitica
 * cronologia delle funzioni disegnate
 * visualizzazione delle coordinate sulla curva
 * scala del grafico regolabile (zoom)
