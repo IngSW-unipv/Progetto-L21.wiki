@@ -17,7 +17,7 @@ Il sistema deve consetire:
 ### Requisiti non funzionali:
 > Requisiti del prodotto
 * livello di approsimazione a scelta dell'utente
-* qualsiasi utente deve essere in grado si usare il sistema con una decina di minuti di spiegazione
+* l'utente deve essere in grado di usare la calcolatrice grafica dopo una decina di minuti di spiegazione
 > Requisiti organizzativi
 * linguaggio di programmazione Java
 * compatibilità con Java 8
