@@ -1,1 +1,1 @@
-Per eseguire il programma ..
+Qui su GitHub sono presenti "delle" release dell'applicazione, calcolatrice di funzione. Per l'esecuzione sarà sufficiente scaricare la cartella zip, estrarre l'archivio e cliccare sul jar. Partirà così l'applicazione GUI con tutte le sue funzionalità.
