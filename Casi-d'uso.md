@@ -37,4 +37,4 @@ b] L'utente disegnsatore ha la possibilità di cambiare la lingua e i colori del
 # Use Case UC2: Disegno della derivata
 _(forma breve)_
 
-L'utente disegnatore inserisce una funzione. La calcolatrice grafica traccia il disegno della curva e permette all'utente disegnatore di calcolare e disegnare la derivata dell'espressione inserita.
+L'utente disegnatore inserisce una funzione. La calcolatrice grafica traccia il disegno della curva e mostra all'utente disegnatore di calcolare e disegnare la derivata dell'espressione inserita.
