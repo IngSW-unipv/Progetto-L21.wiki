@@ -152,7 +152,7 @@ A oggi CalculatorListener è implementato da:
 
 * GraphPanel
 * InsertedFunctionsPanel
-* TextualScanning (la nostra shell UI sperimentale)
+* Shell (la nostra shell UI sperimentale)
 
 ## GraphPanel: disegno di una funzione
 
