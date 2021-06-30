@@ -51,7 +51,7 @@ Ciascun CalcutorListener può poi decidere cosa farsene della nuova FunctionIF c
 
 Per esempio: GraphPanel plotta la FunctionIF, mostrandola sul grafico.
 
-InsertedFunctionsPanel crea un nuovo bottone per ciascuna FunctionIF plottata, con delle opzioni quali "rimuovi", "differenzia", "salva"...
+InsertedFunctionsPanel crea un nuovo bottone per ciascuna FunctionIF plottata, con delle opzioni quali "rimuovi", "differenzia".
 
 
 
